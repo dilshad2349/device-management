@@ -19,7 +19,11 @@ public class Device {
 
     private String location;
 
-    @Column(name = "created_at")
+    @Column(
+            name = "created_at",
+            insertable = false,
+            updatable = false
+    )
     private java.sql.Timestamp createdAt;
 
     public Long getDeviceId() {
